@@ -1,4 +1,4 @@
-# Cópia e Cola
+# Copia e Cola
 
 A lightweight web tool for pasting, previewing, and comparing images directly from the clipboard. Built to simplify everyday workflows without having to save images first.
 
