@@ -4,8 +4,6 @@ A lightweight web tool for pasting, previewing, and comparing images directly fr
 
 **Features:** paste with Ctrl + V, view up to four images, zoom in, and remove images individually.
 
-**Built with:** HTML, CSS and JavaScript.
-
-**Logo:** designed by me.
+**Tools:** HTML, CSS, JavaScript and Figma (original logo design by me).
 
 [Try it here](https://copia-e-cola-lyart.vercel.app/)
