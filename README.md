@@ -6,4 +6,6 @@ A lightweight web tool for pasting, previewing, and comparing images directly fr
 
 **Built with:** HTML, CSS and JavaScript.
 
+**Logo:** designed by me.
+
 [Try it here](https://copia-e-cola-lyart.vercel.app/)
